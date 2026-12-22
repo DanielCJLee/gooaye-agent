@@ -15,6 +15,10 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 INITIAL_PROMPT = '以下是台灣 Podcast 股癌的繁體中文逐字稿，包含投資與生活話題。'
+SAMPLE_RATE = 16000
+# faster-whisper can drop speech between windows; re-run gaps this long that are audible.
+GAP_SECONDS = 1.5
+GAP_MIN_RMS = 0.05
 DEFAULT_MODELS = {
     'mlx-whisper': 'mlx-community/whisper-large-v3-turbo',
     'faster-whisper': 'mobiuslabsgmbh/faster-whisper-large-v3-turbo',
@@ -39,11 +43,44 @@ def faster_whisper_transcriber(model_path, workers, threads):
     model = WhisperModel(model_path, device='auto', compute_type='int8',
                          cpu_threads=threads, num_workers=workers)
 
-    def transcribe(audio):
-        waveform = numpy.frombuffer(subprocess.check_output([
+    def decode(audio):
+        return numpy.frombuffer(subprocess.check_output([
             'ffmpeg', '-v', 'error', '-i', str(audio),
-            '-f', 'f32le', '-ac', '1', '-ar', '16000', '-',
+            '-f', 'f32le', '-ac', '1', '-ar', str(SAMPLE_RATE), '-',
         ]), numpy.float32)
+
+    def fill_gaps(rows, waveform):
+        """Re-transcribe audible spans that Whisper skipped at a window boundary."""
+        filled, previous_end, spans = [], 0.0, []
+        for row in rows:
+            start, end = previous_end, row['start']
+            clip = waveform[int(start * SAMPLE_RATE):int(end * SAMPLE_RATE)]
+            if end - start >= GAP_SECONDS and float(numpy.sqrt((clip ** 2).mean())) >= GAP_MIN_RMS:
+                segments, _ = model.transcribe(
+                    clip, language='zh', task='transcribe', beam_size=1, temperature=0.0,
+                    condition_on_previous_text=False,
+                )
+                recovered = []
+                for segment in segments:
+                    if segment.no_speech_prob > 0.6 or segment.avg_logprob < -1 or not segment.text.strip():
+                        continue
+                    extra = asdict(segment)
+                    extra.pop('words', None)
+                    extra.update(start=round(start + segment.start, 2),
+                                 end=round(min(start + segment.end, end), 2), gap_filled=True)
+                    if extra['end'] > extra['start']:
+                        recovered.append(extra)
+                if recovered:
+                    filled.extend(recovered)
+                    spans.append(f'{start:.1f}-{end:.1f}s')
+            filled.append(row)
+            previous_end = max(previous_end, row['end'])
+        for index, row in enumerate(filled):
+            row['id'] = index
+        return filled, spans
+
+    def transcribe(audio):
+        waveform = decode(audio)
         # Higher temperatures are only retried for windows that fail Whisper's own
         # repetition/log-probability checks; each segment records the one used.
         segments, info = model.transcribe(
@@ -56,8 +93,16 @@ def faster_whisper_transcriber(model_path, workers, threads):
             row = asdict(segment)
             row.pop('words', None)
             rows.append(row)
-        return {'text': ''.join(row['text'] for row in rows), 'segments': rows,
-                'language': info.language}
+        return finish({'segments': rows, 'language': info.language}, waveform)
+
+    def finish(result, waveform):
+        result['segments'], spans = fill_gaps(result['segments'], waveform)
+        result['text'] = ''.join(row['text'] for row in result['segments'])
+        if spans:
+            result['postprocessing'] = 're-transcribed skipped spans: ' + ', '.join(spans)
+        return result
+
+    transcribe.repair = lambda audio, result: finish(result, decode(audio))
     return transcribe
 
 
