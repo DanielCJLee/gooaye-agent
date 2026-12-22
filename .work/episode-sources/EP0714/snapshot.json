@@ -15,13 +15,13 @@
   },
   "transcript": {
     "path": "transcript.md",
-    "size_bytes": 59099,
-    "sha256": "6361231f44bfde98680585a3941617f4d0c10cb1b528e23267d15b73ef3e09c0",
+    "size_bytes": 59146,
+    "sha256": "310d1602fb0a21a35ef6cc0381b54522e3955c13da8c376c20d97a144147171e",
     "transcription": {
       "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
       "transcribed_at": "2026-12-22T10:34:28.475682+00:00",
       "review_status": "machine_transcribed_not_manually_verified",
-      "asr_result_sha256": "5db722dab650a18cf11291f748ffc2f2fd3f9d73323f4e2ad97a359b935bbbe6",
+      "asr_result_sha256": "9435638a699346354b4866e9ec99acfd0079ec0ebe35eab43ed95f3c7233ea4b",
       "asr_result_path": ".work/asr-transcripts/EP0714.json",
       "normalization": "opencc-python-reimplemented 0.1.7 s2twp; original text retained in ASR JSON",
       "content_start_line": "43",
@@ -38,7 +38,7 @@
       "transcript": "https://rss.soundon.fm/rssf/954689a5-3096-43a4-a80b-7810b219cef3/feedurl/52dc3b92-2b06-49b6-ae34-821a9d632754/rssFileVip.mp3?timestamp=1794641725086",
       "youtube_metadata": "https://www.youtube.com/feeds/videos.xml?channel_id=UC23rnlQU_qE3cec9x709peA"
     },
-    "fetched_at": "2026-12-22T10:35:13.565234+00:00"
+    "fetched_at": "2026-12-22T11:30:18.056178+00:00"
   },
-  "content_sha256": "172254f374610b23f657c5dc54030a7cde785c57891d7d3e6d588a1982b22454"
+  "content_sha256": "97b3d7106060b15cd82ca88921e45338f51386e6053d840638d56910985a276f"
 }

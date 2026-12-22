@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "episode": 719,
+  "official": {
+    "youtube_id": "4c1CAVc7gEM",
+    "youtube_title": "EP719 | garmin run 21k 02:08:28",
+    "published_at": "2026-12-02T08:02:39+00:00",
+    "duration_seconds": 3037
+  },
+  "archive": {
+    "filename": "EP0719.md",
+    "display_title": "EP719 | garmin run 21k 02:08:28",
+    "date": "2026-12-02",
+    "summary": "官方節目音訊自動語音辨識；主題與引述依完整轉錄文字抽取。"
+  },
+  "transcript": {
+    "path": "transcript.md",
+    "size_bytes": 60061,
+    "sha256": "6bc8afc0ae25983587481f2203027972a41ca489cf9cc7a76a3ec9f9624c9d28",
+    "transcription": {
+      "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+      "transcribed_at": "2026-12-22T11:07:19.223642+00:00",
+      "review_status": "machine_transcribed_not_manually_verified",
+      "asr_result_sha256": "d9501989e94e3f690ea5efa2f6e5f2fac13a31d8479b3f54561bd12e5a816936",
+      "asr_result_path": ".work/asr-transcripts/EP0719.json",
+      "normalization": "opencc-python-reimplemented 0.1.7 s2twp; original text retained in ASR JSON",
+      "content_start_line": "38",
+      "engine": "faster-whisper",
+      "model": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+      "audio_url": "https://rss.soundon.fm/rssf/954689a5-3096-43a4-a80b-7810b219cef3/feedurl/e195a355-fec5-4ef8-a96d-f959a6277d93/rssFileVip.mp3?timestamp=1796281618876",
+      "audio_sha256": "52ab92770a7cbace234a05603094a8e32ee007c39b46a0b73ec70f7995989f68"
+    }
+  },
+  "provenance": {
+    "source_urls": {
+      "audio": "https://rss.soundon.fm/rssf/954689a5-3096-43a4-a80b-7810b219cef3/feedurl/e195a355-fec5-4ef8-a96d-f959a6277d93/rssFileVip.mp3?timestamp=1796281618876",
+      "duration_metadata": "https://feeds.soundon.fm/podcasts/954689a5-3096-43a4-a80b-7810b219cef3.xml",
+      "transcript": "https://rss.soundon.fm/rssf/954689a5-3096-43a4-a80b-7810b219cef3/feedurl/e195a355-fec5-4ef8-a96d-f959a6277d93/rssFileVip.mp3?timestamp=1796281618876",
+      "youtube_metadata": "https://www.youtube.com/feeds/videos.xml?channel_id=UC23rnlQU_qE3cec9x709peA"
+    },
+    "fetched_at": "2026-12-22T11:25:20.546858+00:00"
+  },
+  "content_sha256": "6a5956c5ec67a698f24a0305e00bc01030ffc855d8afe70b77d5224ae6187dd8"
+}
