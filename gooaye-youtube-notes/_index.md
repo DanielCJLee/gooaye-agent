@@ -1,6 +1,6 @@
 # 全集索引
 
-共 711 集節目（710 支公開 YouTube 影片）、5,469 章、10,938 條逐字稿摘錄；涵蓋 EP1–EP711。章節按完整逐字稿內容順序編排，非精確時間碼。
+共 724 集節目（723 支公開 YouTube 影片）、5,573 章、11,146 條逐字稿摘錄；涵蓋 EP1–EP724。章節按完整逐字稿內容順序編排，非精確時間碼。
 
 ## 📚 主題專題深度指南 (Thematic Topic Guides)
 
@@ -17,7 +17,7 @@
 
 | 年份 | 集數 |
 |---:|---:|
-| 2026 | 88 |
+| 2026 | 101 |
 | 2025 | 105 |
 | 2024 | 104 |
 | 2023 | 104 |
@@ -29,6 +29,19 @@
 
 | 集數 | 日期 | 片長 | 章節 | 標題 | 連結 |
 |---:|:---:|---:|---:|---|:---:|
+| [EP724](episodes/EP0724.md) | 2026-12-19 | 53:23 | 8 | EP724 \| 🌧 | [觀看](https://www.youtube.com/watch?v=okDII8G-uvo) |
+| [EP723](episodes/EP0723.md) | 2026-12-16 | 52:47 | 8 | EP723 \| 🦴 | [觀看](https://www.youtube.com/watch?v=AsiyspX1-YI) |
+| [EP722](episodes/EP0722.md) | 2026-12-12 | 51:33 | 8 | EP722 \| 🦦 | [觀看](https://www.youtube.com/watch?v=n0L3iqDL2jg) |
+| [EP721](episodes/EP0721.md) | 2026-12-09 | 51:06 | 8 | EP721 \| 🌵 | [觀看](https://www.youtube.com/watch?v=qOGoAbKnPHY) |
+| [EP720](episodes/EP0720.md) | 2026-12-05 | 50:49 | 8 | EP720 \| 🌰 | [觀看](https://www.youtube.com/watch?v=43zjCA2sU3Q) |
+| [EP719](episodes/EP0719.md) | 2026-12-02 | 50:37 | 8 | EP719 \| garmin run 21k 02:08:28 | [觀看](https://www.youtube.com/watch?v=4c1CAVc7gEM) |
+| [EP718](episodes/EP0718.md) | 2026-11-28 | 51:09 | 8 | EP718 \| 🦝 | [觀看](https://www.youtube.com/watch?v=0UOcbS3l3SQ) |
+| [EP717](episodes/EP0717.md) | 2026-11-25 | 50:31 | 8 | EP717 \| 🦪 | [觀看](https://www.youtube.com/watch?v=6mQCdt-T4qY) |
+| [EP716](episodes/EP0716.md) | 2026-11-21 | 52:37 | 8 | EP716 \| 🍒 | [觀看](https://www.youtube.com/watch?v=TBTMp-Gqieg) |
+| [EP715](episodes/EP0715.md) | 2026-11-18 | 51:58 | 8 | EP715 \| 🥐 | [觀看](https://www.youtube.com/watch?v=he7MpS37yQI) |
+| [EP714](episodes/EP0714.md) | 2026-11-14 | 50:49 | 8 | EP714 \| 🥏 | [觀看](https://www.youtube.com/watch?v=4eld9a5q5l0) |
+| [EP713](episodes/EP0713.md) | 2026-11-11 | 52:13 | 8 | EP713 \| 🌲 | [觀看](https://www.youtube.com/watch?v=kaHEk8Kb854) |
+| [EP712](episodes/EP0712.md) | 2026-11-07 | 54:36 | 8 | EP712 \| 🦌 | [觀看](https://www.youtube.com/watch?v=B29biCAkl70) |
 | [EP711](episodes/EP0711.md) | 2026-11-04 | 49:34 | 7 | 不用養牛與魏軍武將面相 | [觀看](https://www.youtube.com/watch?v=D6bBOFrKf9U) |
 | [EP710](episodes/EP0710.md) | 2026-10-31 | 50:53 | 8 | 小次郎看盤與喪失宙斯法則 | [觀看](https://www.youtube.com/watch?v=4gYDl3wY8fA) |
 | [EP709](episodes/EP0709.md) | 2026-10-28 | 52:15 | 8 | 跑步練心與S1恐怖平衡 | [觀看](https://www.youtube.com/watch?v=rOxoB0xqfiw) |

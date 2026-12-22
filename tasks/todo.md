@@ -122,3 +122,13 @@
 - [x] 驗證：pytest 285 passed、2 skipped；verify 0 defects；audit 703 集 0 defects；topics audit 4 guides 0 defects；doctor 通過；git diff --check 通過。
 - 備註：Whisper 在 EP703 尾端靜音處產生幻覺句（「请不吝点赞 订阅 转发 打赏支持明镜与点点栏目」，3043.4–3073.4 秒，超出音訊長度），已自 ASR JSON 移除並記錄於 `postprocessing` 欄位。
 - 無程式碼變更；尚未提交或推送 Git。
+
+# 2026-12-22 更新 EP712–EP724
+- 驗收：EP1–EP724 來源、冷封存、雙層筆記與正式索引完整；Manifest 與主題審計通過，ASR 明確標示未人工校對；提交並推送至 origin/main。
+- [x] 查核官方 metadata 與第三方逐字稿：SoundOn / YouTube 皆至 EP724（2026-12-19），第三方 archive 仍停在 EP711。
+- [x] 13 集官方音訊 ASR（faster-whisper large-v3-turbo，CPU）；音訊長度與官方片長相符，無重複句、低信心分段或尾端幻覺。
+- [x] 補回視窗交界漏掉的語音（`fill_gaps`），補字後依新摘錄重核標題。
+- [x] 標題/觀點快取：由 AI 代理依每章入選摘錄逐章撰寫（未經真人複核），HeadingQualityEngine / TakeawayQualityEngine 逐章通過。
+- [x] 交易式發布 724 集 / 5,573 章 / 1,455 artifacts；同步 README、CONTEXT 與技能收錄範圍。
+- [x] 驗證：pytest 297 passed、2 skipped；verify 0 defects；audit 724 集 0 defects；topics audit 4 guides 0 defects；doctor 通過；git diff --check 通過；原有 711 集雙層筆記無變動。
+- 風險與回復：ASR 專有名詞與數字可能誤聽，尚未逐句人工校音；以 revert 回復，不改寫歷史。

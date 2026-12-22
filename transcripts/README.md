@@ -2,8 +2,8 @@
 
 本目錄為獨立永久封存的股癌 (Gooaye) Podcast 完整逐字稿集合，旨在作為防範外部非官方逐字稿網站（如 whatmkreallysaid.com）未來可能下線或資料失聯的獨立冷備份存檔層。
 
-- **總集數：** 723 集 (EP0001 - EP0723)
-- **涵蓋時間：** 2020-02-27 至 2026-12-16
+- **總集數：** 724 集 (EP0001 - EP0724)
+- **涵蓋時間：** 2020-02-27 至 2026-12-19
 - **規格：** 包含標準 YAML Frontmatter；第三方逐字稿保留原文，自動語音轉錄另列音訊與模型來源。
 - **存放定位：** 獨立於 `.work/` 處理管線與 `gooaye-youtube-notes/` 雙層導航筆記發布目錄之外
 - **來源：** 各集記錄逐字稿來源；自動轉錄不代表已逐句人工校對。
@@ -735,3 +735,4 @@
 | EP0721 | 2026-12-09 | 51:06 | EP721 \| 🌵 | [EP0721.md](EP0721.md) | [YouTube](https://www.youtube.com/watch?v=qOGoAbKnPHY) |
 | EP0722 | 2026-12-12 | 51:33 | EP722 \| 🦦 | [EP0722.md](EP0722.md) | [YouTube](https://www.youtube.com/watch?v=n0L3iqDL2jg) |
 | EP0723 | 2026-12-16 | 52:47 | EP723 \| 🦴 | [EP0723.md](EP0723.md) | [YouTube](https://www.youtube.com/watch?v=AsiyspX1-YI) |
+| EP0724 | 2026-12-19 | 53:23 | EP724 \| 🌧 | [EP0724.md](EP0724.md) | [YouTube](https://www.youtube.com/watch?v=okDII8G-uvo) |
