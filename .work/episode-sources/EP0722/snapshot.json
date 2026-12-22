@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "episode": 722,
+  "official": {
+    "youtube_id": "n0L3iqDL2jg",
+    "youtube_title": "EP722 | 🦦",
+    "published_at": "2026-12-12T07:51:24+00:00",
+    "duration_seconds": 3093
+  },
+  "archive": {
+    "filename": "EP0722.md",
+    "display_title": "EP722 | 🦦",
+    "date": "2026-12-12",
+    "summary": "官方節目音訊自動語音辨識；主題與引述依完整轉錄文字抽取。"
+  },
+  "transcript": {
+    "path": "transcript.md",
+    "size_bytes": 60358,
+    "sha256": "b53d33effa14f74e413d865dd25de252c07261ae8685732ba889b73cec88337e",
+    "transcription": {
+      "model_revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+      "transcribed_at": "2026-12-22T11:46:08.344091+00:00",
+      "review_status": "machine_transcribed_not_manually_verified",
+      "asr_result_sha256": "69d9c26a94a54b2280b93d48ef0165003201b9e1b4583c9008360ad5cbd1e891",
+      "asr_result_path": ".work/asr-transcripts/EP0722.json",
+      "normalization": "opencc-python-reimplemented 0.1.7 s2twp; original text retained in ASR JSON",
+      "content_start_line": "40",
+      "engine": "faster-whisper",
+      "model": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+      "audio_url": "https://rss.soundon.fm/rssf/954689a5-3096-43a4-a80b-7810b219cef3/feedurl/8787d9d0-f781-4f17-8260-a4db2c62a89f/rssFileVip.mp3?timestamp=1797059299891",
+      "audio_sha256": "2f7621d33cb77d2ebbf4ec2974a070db357e69fd366a95106563a3f12b940b55"
+    }
+  },
+  "provenance": {
+    "source_urls": {
+      "audio": "https://rss.soundon.fm/rssf/954689a5-3096-43a4-a80b-7810b219cef3/feedurl/8787d9d0-f781-4f17-8260-a4db2c62a89f/rssFileVip.mp3?timestamp=1797059299891",
+      "duration_metadata": "https://feeds.soundon.fm/podcasts/954689a5-3096-43a4-a80b-7810b219cef3.xml",
+      "transcript": "https://rss.soundon.fm/rssf/954689a5-3096-43a4-a80b-7810b219cef3/feedurl/8787d9d0-f781-4f17-8260-a4db2c62a89f/rssFileVip.mp3?timestamp=1797059299891",
+      "youtube_metadata": "https://www.youtube.com/feeds/videos.xml?channel_id=UC23rnlQU_qE3cec9x709peA"
+    },
+    "fetched_at": "2026-12-22T11:47:27.010358+00:00"
+  },
+  "content_sha256": "1e3058a13676afdb8bfe53ffa5cc5930f9af7e12ae6dfda930b92c31acecf041"
+}
