@@ -7,7 +7,7 @@
 ## 核心領域實體 (Core Domain Entities)
 
 ### 1. Episode (`EpisodeMetadata`)
-- 正式 Knowledge Base Publication 涵蓋 EP1 至 EP711（共 711 集，無缺號；EP232 改以官方 Podcast feed 提供識別與片長）。先前 legacy release 只涵蓋 689 支影片；EP694–EP700 與 EP703 使用官方音訊 ASR 來源，尚未人工校對。
+- 正式 Knowledge Base Publication 涵蓋 EP1 至 EP724（共 724 集，無缺號；EP232 改以官方 Podcast feed 提供識別與片長）。先前 legacy release 只涵蓋 689 支影片；EP694–EP700、EP703 與 EP712–EP724 使用官方音訊 ASR 來源，尚未人工校對。
 - 每集包含集數編號、官方原始標題、發布日期及其來源、片長與完整逐字稿；第三方來源另有策展標題。
 
 ### 1a. Video-less Episode（無公開影片集數）
@@ -50,7 +50,7 @@
 - 不包含原始音訊、生成後的 Episode Note 或 Knowledge Base Publication。
 
 ### 12. Knowledge Base Publication（知識庫發布）
-- 一份可獨立使用的完整知識庫發行版；目前涵蓋 711 集雙層 Episode Notes、四份 Topic Guides、索引與導覽文件，並以 SHA-256 Manifest 識別其完整內容。
+- 一份可獨立使用的完整知識庫發行版；目前涵蓋 724 集雙層 Episode Notes、四份 Topic Guides、索引與導覽文件，並以 SHA-256 Manifest 識別其完整內容。
 - 與 689-video legacy release 有明確區別；只有完整 corpus 才是 Publication。
 
 ### 13. Preview（預覽）
@@ -140,7 +140,7 @@
 - 跨集數主題專題合成與品質審計深模組：
   - **`TopicDefinition`**：定義主題標識、關鍵字、核心概念與分類。
   - **`ThematicChapterRef`**：包含集數編號、日期、章節標題、Takeaway 與權重關聯評分的引用物件。
-  - **`TopicGuideSynthesizer`**：從目前 711 集 Manifest-managed Publication 的筆記中依時序聚合相關章節、提煉年度里程碑與核心結論矩陣。
+  - **`TopicGuideSynthesizer`**：從目前 724 集 Manifest-managed Publication 的筆記中依時序聚合相關章節、提煉年度里程碑與核心結論矩陣。
   - **`TopicGuideRenderer`**：渲染標準主題專題 Markdown 手冊（`gooaye-youtube-notes/topics/{slug}.md`）與主題總覽索引（`topics/README.md`）。
   - **`TopicQualityAuditor`**：100% 驗證專題手冊之章節引用存在性、發布日期對齊度與點擊連結有效性。
 
@@ -165,7 +165,7 @@
 ### 20. Gooaye Skill (`.agents/skills/gooaye/SKILL.md`)
 - **定位**：極低 Token 待機開銷（~30 tokens）的漸進式按需技能。
 - **雙模態機制 (Dual-Mode)**：
-  - **Archive Query (客觀檢索模式)**：檢索目前 711 集 Manifest-managed Publication 的結構化筆記與跨集數主題專題手冊，提供精確集數、章節、核心觀點與逐字稿引述。
+  - **Archive Query (客觀檢索模式)**：檢索目前 724 集 Manifest-managed Publication 的結構化筆記與跨集數主題專題手冊，提供精確集數、章節、核心觀點與逐字稿引述。
   - **Mindset Roasting (主委心態健檢模式)**：切換謝孟恭口吻，基於部位管理、停損紀律、期望值計算進行風險拷問。
 - **階梯式檢索 (Multi-Stage Progressive Search)**：
   - Stage 1: 先在 `_index.md` 與 `episodes/` 中透過語意或關鍵字定位 1–3 集（~150KB 全域索引）。

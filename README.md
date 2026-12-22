@@ -1,20 +1,20 @@
 # Gooaye Agent & Knowledge Base (股癌知識庫與智能代理)
 
-[![Episodes](https://img.shields.io/badge/Episodes-711%20Episodes-blue.svg)](gooaye-youtube-notes/_index.md)
-[![Chapters](https://img.shields.io/badge/Chapters-5%2C469%20Topics-orange.svg)](gooaye-youtube-notes/_index.md)
+[![Episodes](https://img.shields.io/badge/Episodes-724%20Episodes-blue.svg)](gooaye-youtube-notes/_index.md)
+[![Chapters](https://img.shields.io/badge/Chapters-@CH2C@%20Topics-orange.svg)](gooaye-youtube-notes/_index.md)
 [![Topic Guides](https://img.shields.io/badge/Topics-4%20Playbooks-green.svg)](gooaye-youtube-notes/topics/README.md)
-[![Cold Transcripts](https://img.shields.io/badge/Transcripts-711%20Transcripts-red.svg)](transcripts/README.md)
+[![Cold Transcripts](https://img.shields.io/badge/Transcripts-724%20Transcripts-red.svg)](transcripts/README.md)
 [![Skill Architecture](https://img.shields.io/badge/Antigravity-Progressive%20Skill-purple.svg)](.agents/skills/gooaye/SKILL.md)
 
-本專案將《Gooaye 股癌》目前可用的 **711 集 Episode Source**（EP1–EP711 全套完整無缺漏；561+ 小時）經由雙層混合架構（Dual-Tier Hybrid Extractive-Distilled Pipeline），整理為結構化觀念章節、單句核心觀點判斷與真實逐字稿引述，並提煉出 **4 大跨集數主題專題手冊**；全套知識庫封裝為符合 Antigravity 規範之極低 Token 待機開銷（~30 tokens）的漸進式按需技能（Progressive Skill）。此外，專案亦設立獨立之 **永久完整逐字稿冷封存庫（Cold Transcript Archive）**，防止外部站點失聯。
+本專案將《Gooaye 股癌》目前可用的 **724 集 Episode Source**（EP1–EP724 全套完整無缺漏；@HRS@+ 小時）經由雙層混合架構（Dual-Tier Hybrid Extractive-Distilled Pipeline），整理為結構化觀念章節、單句核心觀點判斷與真實逐字稿引述，並提煉出 **4 大跨集數主題專題手冊**；全套知識庫封裝為符合 Antigravity 規範之極低 Token 待機開銷（~30 tokens）的漸進式按需技能（Progressive Skill）。此外，專案亦設立獨立之 **永久完整逐字稿冷封存庫（Cold Transcript Archive）**，防止外部站點失聯。
 
-> 先前的 legacy release 僅有 **689 支影片**；目前正式 Knowledge Base Publication 為 711 集（EP232 已自逐字稿庫補齊）。`download` 只建立或驗證 Episode Source Snapshot，絕不自動合成或發布。
+> 先前的 legacy release 僅有 **689 支影片**；目前正式 Knowledge Base Publication 為 724 集（EP232 已自逐字稿庫補齊）。`download` 只建立或驗證 Episode Source Snapshot，絕不自動合成或發布。
 
 > [!NOTE]
 > **最新集數與收錄狀態說明 (Episode Status & Sync Tracking)**：
-> - **本專案知識庫與冷封存庫**：完整收錄 **EP1–EP711**（全套 711 集無缺漏，涵蓋至 2026-11-04 之 EP711）。
-> - **官方節目最新發布進度**：截至 2026-12-11 查核，官方 YouTube RSS 已到 **EP721**；第三方逐字稿索引僅至 EP711，EP712 至 EP721 尚未納入（待第三方逐字稿或官方音訊 ASR 補齊）。
-> - **來源與校對狀態**：EP1–EP693 與 EP701–EP702、EP704–EP711 來自第三方逐字稿；EP694–EP700 與 EP703 依使用者要求改以官方 SoundOn RSS 音訊、本機 MLX Whisper large-v3-turbo 轉錄（[ADR 0006](docs/adr/0006-official-audio-asr-fallback.md)）。機器轉錄尚未人工校對，專有名詞與數字可能誤聽；引用精確措辭時應核對原音。
+> - **本專案知識庫與冷封存庫**：完整收錄 **EP1–EP724**（全套 724 集無缺漏，涵蓋至 2026-12-19 之 EP724）。
+> - **官方節目最新發布進度**：截至 2026-12-22 查核，官方 YouTube RSS 最新為 **EP724**，已全數收錄；第三方逐字稿索引仍僅至 EP711，EP712 至 EP724 改以官方音訊 ASR 補齊。
+> - **來源與校對狀態**：EP1–EP693 與 EP701–EP702、EP704–EP711 來自第三方逐字稿；EP694–EP700、EP703 與 EP712–EP724 依使用者要求改以官方 SoundOn RSS 音訊、本機 Whisper large-v3-turbo 轉錄（EP694–EP703 用 MLX Whisper，EP712–EP724 用 faster-whisper；見 [ADR 0006](docs/adr/0006-official-audio-asr-fallback.md)）。機器轉錄尚未人工校對，專有名詞與數字可能誤聽；引用精確措辭時應核對原音。
 
 ---
 
@@ -27,11 +27,11 @@ gooaye-agent/
 │       └── gooaye/
 │           └── SKILL.md                    # Gooaye 漸進式雙模態技能主定義檔
 │
-├── transcripts/                            # 711 集完整逐字稿永久封存庫 (Cold Archive)
+├── transcripts/                            # 724 集完整逐字稿永久封存庫 (Cold Archive)
 │   ├── README.md                           # 全集逐字稿索引表與元數據導覽
-│   └── EP0001.md ~ EP0711.md               # 逐字稿全文與來源、校對狀態 (含 YAML Frontmatter)
+│   └── EP0001.md ~ EP0724.md               # 逐字稿全文與來源、校對狀態 (含 YAML Frontmatter)
 │
-├── gooaye-youtube-notes/                    # 711 集受 Manifest 管理的正式知識庫
+├── gooaye-youtube-notes/                    # 724 集受 Manifest 管理的正式知識庫
 │   ├── README.md                           # 筆記資料集統計與限制說明
 │   ├── _index.md                           # 全集章節大綱與關鍵字快速檢索表 (Stage 1 索引)
 │   ├── publication-manifest.json           # 所有發布檔案的 SHA-256 Manifest
@@ -41,7 +41,7 @@ gooaye-agent/
 │   │   ├── investment-mindset-and-risk-control.md
 │   │   ├── macro-cycle-and-asset-allocation.md
 │   │   └── apple-and-consumer-electronics.md
-│   └── episodes/                           # EP0001.md ~ EP0711.md 雙層觀念筆記（全套完整無缺漏）
+│   └── episodes/                           # EP0001.md ~ EP0724.md 雙層觀念筆記（全套完整無缺漏）
 │
 ├── docs/                                   # 系統架構規格與決策紀錄
 │   ├── adr/
@@ -168,7 +168,7 @@ python3 .work/cli.py download --episode 693 --force
 # 2. 執行環境與數據源體檢
 python3 .work/cli.py doctor
 
-# 3. 執行全集 711 集標題與觀點品質審計
+# 3. 執行全集 724 集標題與觀點品質審計
 python3 .work/cli.py audit
 
 # 4. 執行四大主題專題手冊品質審計
@@ -191,18 +191,20 @@ python3 scripts/export_cold_transcripts.py --episode 693
 pytest .work/
 ```
 
-官方音訊 ASR 補集（需先備妥已核對集數的音訊與官方 RSS metadata，並在 `.venv` 安裝可選的 `mlx-whisper`、`opencc-python-reimplemented==0.1.7`，另備妥 `ffmpeg` 及本機模型）：
+官方音訊 ASR 補集（需先備妥已核對集數的音訊與官方 RSS metadata，並在 `.venv` 安裝可選的 `mlx-whisper`（Apple silicon）或 `faster-whisper`（其他環境）、`opencc-python-reimplemented==0.1.7`，另備妥 `ffmpeg` 及本機模型）：
 
 ```bash
 .venv/bin/python scripts/transcribe_episode_audio.py .work/audio/EP069{4,5,6,7,8,9}.mp3 --output-dir .work/asr-transcripts
 .venv/bin/python scripts/import_asr_episodes.py --metadata .work/asr-transcripts/official-metadata.json --episodes 694 695 696 697 698 699 --audio-dir .work/audio --asr-dir .work/asr-transcripts
 ```
 
+沒有 Apple silicon 時，在轉錄指令加上 `--engine faster-whisper`；`--workers` 可同時轉錄多集，`--threads` 是每集使用的 CPU 執行緒數。faster-whisper 偶爾會漏掉視窗交界的語音，腳本會自動重轉有聲空檔，補回的分段在 JSON 標記 `gap_filled`。
+
 ASR 補集另保留 `.work/asr-transcripts/EPxxxx.json` 的音訊 SHA-256、模型版本、轉錄時間及分段時間證據；來源快照記錄官方音訊來源。匯入逐字稿以 OpenCC `s2twp` 正規化繁體字，JSON 保留原始轉錄；人工檢視的 `content_start_segment`（從 0 起算）僅讓筆記合成略過開頭業配，封存仍保留全稿。合成階段會合併相鄰 ASR 分段並補標點以利摘錄；這些標點不代表原始句界。ASR 來源匯入會同步冷封存；更新正式筆記仍須執行 `publish`。
 
 `--latest` 以 YouTube RSS 的最新官方集數為目標；若 archive 索引或逐字稿尚未齊全，命令會回報 `archive pending` 而不降級。缺少 SoundOn 集目則是來源不一致（source mismatch），會明確失敗。識別來源依序為官方 YouTube RSS、legacy metadata、官方 Podcast feed；最後一層用於頻道已無公開影片的集數。每次成功執行 `download` 都會自動將新集數的完整逐字稿同步匯出至 `transcripts/` 封存庫。
 
-`publish` 是正式 Publication 的唯一寫入入口：它在同層 staging 目錄完整建立 711 集筆記與四份 Topic Guide、寫入 SHA-256 Manifest、驗證整個圖後，才在目的地鎖定期間交易式取代舊根目錄。請預留至少 **兩倍既有發布目錄大小加 100 MiB** 的可用空間；發布失敗會保留先前完整版本並清理暫存 sibling。`verify` 只讀取並驗證現有 legacy 或 Manifest-managed 根目錄。Preview 是局部、顯式且隔離的產出，永遠不能取代正式 Publication。
+`publish` 是正式 Publication 的唯一寫入入口：它在同層 staging 目錄完整建立 724 集筆記與四份 Topic Guide、寫入 SHA-256 Manifest、驗證整個圖後，才在目的地鎖定期間交易式取代舊根目錄。請預留至少 **兩倍既有發布目錄大小加 100 MiB** 的可用空間；發布失敗會保留先前完整版本並清理暫存 sibling。`verify` 只讀取並驗證現有 legacy 或 Manifest-managed 根目錄。Preview 是局部、顯式且隔離的產出，永遠不能取代正式 Publication。
 
 ### 相關架構文件
 - [CONTEXT.md](CONTEXT.md)：核心領域概念、深模組介面與品質閘門標準。
@@ -215,9 +217,9 @@ ASR 補集另保留 `.work/asr-transcripts/EPxxxx.json` 的音訊 SHA-256、模�
 - [ADR 0007](docs/adr/0007-podcast-identity-for-video-less-episodes.md)：無公開影片集數的官方 Podcast 識別來源。
 - [pstack 使用說明](docs/agents/pstack.md)：Codex 工作流程與模型設定。
 - [本次更新紀錄](docs/updates/2026-10-20.md)：本地更新與遠端整合後的收錄狀態。
-- [完整逐字稿封存庫](transcripts/README.md)：711 集逐字稿與來源索引。
+- [完整逐字稿封存庫](transcripts/README.md)：724 集逐字稿與來源索引。
 - [主題專題目錄](gooaye-youtube-notes/topics/README.md)：四大主題專題手冊。
-- [全集索引表](gooaye-youtube-notes/_index.md)：711 集完整章節索引。
+- [全集索引表](gooaye-youtube-notes/_index.md)：724 集完整章節索引。
 
 ---
 
