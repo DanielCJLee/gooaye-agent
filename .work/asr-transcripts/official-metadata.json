@@ -130,5 +130,27 @@
     "soundon_date": "Wed, 18 Nov 2026 07:04:56 GMT",
     "duration": "3118",
     "content_start_segment": 21
+  },
+  {
+    "number": 716,
+    "youtube_id": "TBTMp-Gqieg",
+    "youtube_title": "EP716 | 🍒",
+    "published_at": "2026-11-21T07:44:46+00:00",
+    "audio_url": "https://rss.soundon.fm/rssf/954689a5-3096-43a4-a80b-7810b219cef3/feedurl/9518e365-fb3b-498b-a7f7-fc1c56b33371/rssFileVip.mp3?timestamp=1795245484561",
+    "soundon_title": "EP716 | 🍒",
+    "soundon_date": "Sat, 21 Nov 2026 06:39:15 GMT",
+    "duration": "3157",
+    "content_start_segment": 39
+  },
+  {
+    "number": 717,
+    "youtube_id": "6mQCdt-T4qY",
+    "youtube_title": "EP717 | 🦪",
+    "published_at": "2026-11-25T08:45:34+00:00",
+    "audio_url": "https://rss.soundon.fm/rssf/954689a5-3096-43a4-a80b-7810b219cef3/feedurl/3da75e11-4344-41d7-be41-55d516ec4991/rssFileVip.mp3?timestamp=1795676796348",
+    "soundon_title": "EP717 | 🦪",
+    "soundon_date": "Wed, 25 Nov 2026 07:57:33 GMT",
+    "duration": "3031",
+    "content_start_segment": 18
   }
 ]

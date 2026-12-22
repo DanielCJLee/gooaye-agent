@@ -2,8 +2,8 @@
 
 本目錄為獨立永久封存的股癌 (Gooaye) Podcast 完整逐字稿集合，旨在作為防範外部非官方逐字稿網站（如 whatmkreallysaid.com）未來可能下線或資料失聯的獨立冷備份存檔層。
 
-- **總集數：** 715 集 (EP0001 - EP0715)
-- **涵蓋時間：** 2020-02-27 至 2026-11-18
+- **總集數：** 717 集 (EP0001 - EP0717)
+- **涵蓋時間：** 2020-02-27 至 2026-11-25
 - **規格：** 包含標準 YAML Frontmatter；第三方逐字稿保留原文，自動語音轉錄另列音訊與模型來源。
 - **存放定位：** 獨立於 `.work/` 處理管線與 `gooaye-youtube-notes/` 雙層導航筆記發布目錄之外
 - **來源：** 各集記錄逐字稿來源；自動轉錄不代表已逐句人工校對。
@@ -727,3 +727,5 @@
 | EP0713 | 2026-11-11 | 52:13 | EP713 \| 🌲 | [EP0713.md](EP0713.md) | [YouTube](https://www.youtube.com/watch?v=kaHEk8Kb854) |
 | EP0714 | 2026-11-14 | 50:49 | EP714 \| 🥏 | [EP0714.md](EP0714.md) | [YouTube](https://www.youtube.com/watch?v=4eld9a5q5l0) |
 | EP0715 | 2026-11-18 | 51:58 | EP715 \| 🥐 | [EP0715.md](EP0715.md) | [YouTube](https://www.youtube.com/watch?v=he7MpS37yQI) |
+| EP0716 | 2026-11-21 | 52:37 | EP716 \| 🍒 | [EP0716.md](EP0716.md) | [YouTube](https://www.youtube.com/watch?v=TBTMp-Gqieg) |
+| EP0717 | 2026-11-25 | 50:31 | EP717 \| 🦪 | [EP0717.md](EP0717.md) | [YouTube](https://www.youtube.com/watch?v=6mQCdt-T4qY) |
