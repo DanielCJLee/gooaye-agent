@@ -108,5 +108,27 @@
     "soundon_date": "Wed, 11 Nov 2026 07:21:09 GMT",
     "duration": "3133",
     "content_start_segment": 34
+  },
+  {
+    "number": 714,
+    "youtube_id": "4eld9a5q5l0",
+    "youtube_title": "EP714 | 🥏",
+    "published_at": "2026-11-14T04:51:39+00:00",
+    "audio_url": "https://rss.soundon.fm/rssf/954689a5-3096-43a4-a80b-7810b219cef3/feedurl/52dc3b92-2b06-49b6-ae34-821a9d632754/rssFileVip.mp3?timestamp=1794641725086",
+    "soundon_title": "EP714 | 🥏",
+    "soundon_date": "Sat, 14 Nov 2026 04:00:04 GMT",
+    "duration": "3049",
+    "content_start_segment": 40
+  },
+  {
+    "number": 715,
+    "youtube_id": "he7MpS37yQI",
+    "youtube_title": "EP715 | 🥐",
+    "published_at": "2026-11-18T07:45:30+00:00",
+    "audio_url": "https://rss.soundon.fm/rssf/954689a5-3096-43a4-a80b-7810b219cef3/feedurl/6e0d7037-eff5-4cc1-917e-dc43ef5dedbc/rssFileVip.mp3?timestamp=1794989947395",
+    "soundon_title": "EP715 | 🥐",
+    "soundon_date": "Wed, 18 Nov 2026 07:04:56 GMT",
+    "duration": "3118",
+    "content_start_segment": 21
   }
 ]
