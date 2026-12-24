@@ -167,7 +167,7 @@
 - **雙模態機制 (Dual-Mode)**：
   - **Archive Query (客觀檢索模式)**：檢索目前 724 集 Manifest-managed Publication 的結構化筆記與跨集數主題專題手冊，提供精確集數、章節、核心觀點與逐字稿引述。
   - **Mindset Roasting (主委心態健檢模式)**：切換謝孟恭口吻，基於部位管理、停損紀律、期望值計算進行風險拷問。
-- **外部研究庫（選用平行來源）**：個股／公司／產業／總經查詢時，可另行查證外部 Obsidian 研究庫（`MY_STOCK_RESEARCH_OBSIDIAN` 或 `D:\MyStockResearchObsidian`，存在才讀、唯讀、僅 `.md` 1–3 篇）。與股癌引述並列、分別標明出處，衝突並排呈現；此研究庫不屬於本仓库 Knowledge Base Publication。
+- **外部研究庫（選用平行來源）**：個股／公司／產業／總經查詢時，可另行查證外部 Obsidian 研究庫（`MY_STOCK_RESEARCH_OBSIDIAN` 或 `D:\MyStockResearchObsidian`，存在才讀、唯讀、僅 `.md` 1–3 篇）。與股癌引述並列、分別標明出處，衝突並排呈現；此研究庫不屬於本 repo Knowledge Base Publication。
 - **階梯式檢索 (Multi-Stage Progressive Search)**：
   - Stage 1: 先在 `_index.md` 與 `episodes/` 中透過語意或關鍵字定位 1–3 集（~150KB 全域索引）。
   - Stage 1.5: 宏觀產業與心態問題優先讀取 `topics/{slug}.md` 主題手冊（~1.5k tokens）。
