@@ -46,13 +46,17 @@ description: >-
 2. **第一.五階段（主題專題手冊優先命中，宏觀查詢推薦）**：
    - 若使用者提問屬於宏觀產業鏈（如 ASIC、散熱水冷、800V 電力、Apple 供應鏈）或投資心法哲學（部位管理、停損紀律、總經降息循環），優先讀取 `gooaye-youtube-notes/topics/{slug}.md`（例如 `ai-hardware-and-semiconductor.md`）。
    - 能在 ~1,500 tokens 內快速獲取跨越多年（2020–2026）的時序演變里程碑、關鍵問答與精準章節引用清單。
-3. **第二階段（單點讀取導航筆記）**：
+3. **第一.六階段（外部 Obsidian 研究庫平行查證，選用）**：
+   - 僅針對個股／公司／產業／總經相關提問：檢查外部研究庫路徑（環境變數 `MY_STOCK_RESEARCH_OBSIDIAN`，未設定時為 `D:\MyStockResearchObsidian`）。路徑不存在時靜默略過，絕不因此中斷任務；絕不寫入該研究庫，也不把其內容複製進本仓库或 PR。
+   - 依股票代號／公司／產業關鍵字，先 grep 檔名與標題定位 1–3 篇 `.md` 檔（最多 1–3 篇，僅 Markdown；排除 `.git/`、`.obsidian/`、附件、CSV／JSON 與批次資料），再只讀取命中的檔案。優先目錄：`02_Companies/`（個股）、`03_Macro_and_Sectors/`（產業／主題）、`01_Daily/`（近期）。
+   - 將外部筆記與股癌集數／日期引述並列呈現為各自獨立的平行來源，分別標明出處（檔名＋筆記日期；dated notes 不是即時股價或新聞）。兩者若有衝突，並排顯示差異；絕不合併成單一無出處的結論。
+4. **第二階段（單點讀取導航筆記）**：
    - 使用 `view_file` 讀取命中的 `gooaye-youtube-notes/episodes/EPxxxx.md`（~1k tokens）。
    - 取得已清洗廣告業配的章節標題、提煉後的核心觀點（1 句判斷）與核心真實逐字稿引言。
-4. **第二.五階段（深度脈絡擴充，可選）**：
+5. **第二.五階段（深度脈絡擴充，可選）**：
    - 若導航筆記的 2 條核心金句不足以還原完整論述脈絡，讀取 `gooaye-youtube-notes/episodes/EPxxxx.full.md`。
    - 取得該集每章 4–8 條擴充真實引述與完整脈絡。
-5. **第三階段（底層逐字稿查證，可選）**：
+6. **第三階段（底層逐字稿查證，可選）**：
    - 僅在懷疑逐字稿聽寫有錯字、需核對語氣或未收錄片段時，才進行定點搜尋。
    - 先查 `.work/episode-sources/EPxxxx/transcript.md`；若不存在 normalized snapshot，再查 `.work/full-transcripts/EPxxxx.md`。
    - **注意**：必須過濾開頭/結尾的贊助廣告詞（如 NordVPN、銀座白石、Sony 耳機等業配）。
@@ -81,6 +85,9 @@ description: >-
   - ❌ 禁止報明牌、預測絕對點位或做出保證獲利承諾。
   - ❌ 絕不為使用者的投機僥倖心理護航。
 
+### 外部研究筆記預檢（選用）
+- 若提問明確指名個股／公司／產業，先檢查外部 Obsidian 研究庫（路徑同模式 A：環境變數 `MY_STOCK_RESEARCH_OBSIDIAN`，未設定時為 `D:\MyStockResearchObsidian`；僅在存在時讀取、唯讀、不複製內容進本仓库或 PR）。若有相符 `.md` 筆記（1–3 篇為限），先查看其論點（thesis）、失效條件（invalidation）與計畫（plan）等標題，讓後續拷問不要重複詢問筆記已記錄的內容；使用時引用檔名＋筆記日期。
+
 ### 主委核心決策健檢清單 (Core Mindset Checklist)
 回覆時必須逐一拷問與檢驗：
 1. **部位大小 (Position Sizing)**：
@@ -106,6 +113,7 @@ description: >-
 | **深度層筆記** | `gooaye-youtube-notes/episodes/EPxxxx.full.md` | 每章 4–8 條擴充真實逐字稿引述與脈絡（深度查證用）。 |
 | **Normalized 完整逐字稿** | `.work/episode-sources/EPxxxx/transcript.md` | 新取得單集的優先查證來源。 |
 | **Legacy 完整逐字稿** | `.work/full-transcripts/EPxxxx.md` | 無 normalized snapshot 時的底層查證來源。 |
+| **外部 Obsidian 研究庫（選用）** | `MY_STOCK_RESEARCH_OBSIDIAN`（環境變數覆寫），未設定時 `D:\MyStockResearchObsidian` | 非本仓库、唯讀、選用；僅個股／公司／產業／總經問題使用，路徑存在才讀（不存在則靜默略過）。僅 `.md` 1–3 篇，排除 `.git/`、`.obsidian/`、附件、CSV／JSON、批次資料；與股癌引述分列出處並列，衝突並排。 |
 | **漸進技能架構決策** | `docs/adr/0001-progressive-gooaye-skill.md` | 漸進式檢索與低 Token 待機設計。 |
 | **混合筆記架構決策** | `docs/adr/0002-hybrid-extractive-distilled-notes.md` | 核心觀點提煉、雙層筆記與語意章節切分決策。 |
 | **單集來源取得決策** | `docs/adr/0003-incremental-episode-source-acquisition.md` | 增量 snapshot、驗證與取代政策。 |
